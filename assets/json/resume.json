@@ -103,6 +103,41 @@
   ],
   "certificates": [
     {
+      "name": "Zero Trust for Business Leaders",
+      "date": "2026-11",
+      "issuer": "ISC2",
+      "url": "https://jeanoskii.github.io/assets/pdf/isc2_zero-trust-for-business-leaders",
+      "icon": "fa-solid fa-shield"
+    },
+    {
+      "name": "Cybersecurity Analyst (CySA+)",
+      "date": "2026-09",
+      "issuer": "CompTIA",
+      "url": "https://www.credly.com/badges/7a84a1ec-3582-48ee-8c1e-624757485791",
+      "icon": "fa-solid fa-shield"
+    },
+    {
+      "name": "Cybersecurity",
+      "date": "2026-09",
+      "issuer": "ADBI",
+      "url": "https://jeanoskii.github.io/assets/pdf/adbi_cybersecurity",
+      "icon": "fa-solid fa-shield"
+    },
+    {
+      "name": "Certified Incident Responder (eCIR)",
+      "date": "2026-06",
+      "issuer": "INE Security",
+      "url": "https://certs.ine.com/e38d01ad-87a7-4d3a-9b62-78366a316b21",
+      "icon": "fa-solid fa-shield"
+    },
+    {
+      "name": "Junior Penetration Tester (eJPT)",
+      "date": "2026-04",
+      "issuer": "INE Security",
+      "url": "https://certs.ine.com/308f2b11-012b-4965-8d1a-2476ccad2597",
+      "icon": "fa-solid fa-user-secret"
+    },
+    {
       "name": "Information Gathering - Web Edition: Cybersecurity Labs Powered by Hack The Box",
       "date": "2026-02",
       "issuer": "LinkedIn",
