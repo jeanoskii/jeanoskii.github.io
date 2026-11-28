@@ -8,7 +8,7 @@ subtitle:
 profile:
   align: right
   image: prof_pic_jeano.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: Do or do not, there is no ternary.
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
